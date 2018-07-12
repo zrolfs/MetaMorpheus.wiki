@@ -27,3 +27,4 @@ Neo-Fusion requires several tasks to run and is largely built upon [MetaMorpheus
 **13. Nonspliced identification (Round 2)**: Nonspliced sequences were already identified in task 3, but those were possibly limited by the search space (searching trypsin, searching 8-16 mers). Neo-Fusion exported ambiguities that were identified in the database as a separate nonspliced database to account for missed peptides arising from semi-specific and nonspecific cleavages or peptides longer or shorter than expected.
 
 **14. FDR determination**: Cis-PSP, trans-PSP, and nonspliced results are aggregated and analyzed to determine a level of confidence for the discovered PSPs.
+
