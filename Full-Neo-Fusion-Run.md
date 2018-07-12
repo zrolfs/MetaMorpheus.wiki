@@ -18,9 +18,9 @@ Neo-Fusion requires several tasks to run and is largely built upon [MetaMorpheus
 
 **9. Cis-PSP identification**: The cis-PSPs exported in task 8 are scored and saved.
 
-**10. Database Update: Changes the searched database from the exported cis-PSPs to the exported trans-PSPs.
+**10. Database Update**: Changes the searched database from the exported cis-PSPs to the exported trans-PSPs.
 
-**11. Trans-PSP identification: the trans-PSPs exported in task 8 are scored and saved.
+**11. Trans-PSP identification**: the trans-PSPs exported in task 8 are scored and saved.
 
 **12. Database Update**: Changes the searched database from the exported trans-PSPs to the exported nonspliced peptides.
 
