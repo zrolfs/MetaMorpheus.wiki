@@ -1,3 +1,5 @@
+![](https://imgur.com/a/edG2VS7)
+
 # Search Parameters
 1. Max Missed Cleavages -- The maximum number of peptide-bond cleavages the protease is allowed to miss. For MHC-I-Ip and MHC-II-Ip searches, the maximum missed cleavages is equal to (maximum length - 1).
 2. Protease -- The protease used for protein digestion. For MHC-I-Ip and MHC-II-Ip searches, this is the "non-specific" protease.
