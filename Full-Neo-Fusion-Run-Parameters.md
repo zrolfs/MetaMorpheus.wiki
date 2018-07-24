@@ -1,4 +1,4 @@
-![](https://imgur.com/hXYSxbE)
+![](https://user-images.githubusercontent.com/16883585/43155898-4690a9b8-8f3e-11e8-82bc-042848a3145b.jpg)
 
 # Search Parameters
 1. Max Missed Cleavages -- The maximum number of peptide-bond cleavages the protease is allowed to miss. For MHC-I-Ip and MHC-II-Ip searches, the maximum missed cleavages is equal to (maximum length - 1).
