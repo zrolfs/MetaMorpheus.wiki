@@ -9,8 +9,8 @@
 # Modifications
 8. Modifications -- Fixed and variable modifications only! A modification should only be set as variable if you expect over 10% of all peptides in the sample to contain said modification. All other less abundant modifications (acetyl, phospho, methyl, etc) will be automatically identified by G-PTM-D. Neo-Fusion does not yet identify PSPs that contain PTMs.
 # Searches To Run
-9. Calibrate Files -- (RECOMMENDED). If previously calibrated, input appropriate precursor and product mass tolerances. Default tolerances used by calibration are 15 and 25 PPM for precursor and product tolerances, respectively. Post-Calibration, calibration outputs ideal, file-specific tolerances that are automatically used in subsequent searches.
-10. Identify Novel PTMs -- (RECOMMENDED). If previously analyzed through G-PTM-D, uncheck this box. This task populates the database with common PTMs identified in the MS spectra using G-PTM-D. It results in a dramatically lowered false discovery rate for PSPs. 
+9. Calibrate Files -- (RECOMMENDED). To forgo calibration, input appropriate precursor and product mass tolerances. Calibration outputs suggested file-specific tolerances that are automatically used in subsequent searches. To override these suggested tolerances, calibration must be done prior to a Neo-Fusion search and the file-specific .toml must be modified or deleted.
+10. Identify Novel PTMs -- (RECOMMENDED). If the MS file and database were previously analyzed through G-PTM-D, uncheck this box. This task populates the database with common PTMs that were identified in the MS spectra using G-PTM-D. It results in a dramatically lowered false discovery rate for PSPs. 
 11. Classic Search (Target) -- If a target search has previously been run, the PSM file can be loaded here to skip re-searching.
 12. Classic Search (Decoy) -- If a decoy search has previously been run, the PSM file can be loaded here to skip re-searching.
 13. Search N-Ions -- If a N-Ion search has previously been run, the PSM file can be loaded here to skip re-searching.
