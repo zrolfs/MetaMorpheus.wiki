@@ -4,11 +4,11 @@ Neo-Fusion requires several tasks to run and is largely built upon [MetaMorpheus
 
 **2. G-PTM-D (Recommended)**: Global-PTM-Discovery populates the database with common PTMs identified in your sample, which reduces false positive spliced peptides. (Time: Long)
 
-**3. Nonspliced target search**: Nonspliced peptides are identified for each spectrum to be used later for false discovery rate determination. (Time: Short)
+**3. Nonspliced Target Search**: Nonspliced peptides are identified for each spectrum to be used later for false discovery rate determination. (Time: Short)
 
-**4. Nonspliced decoy search**: Reversed peptide sequences are generated to later determine the false discovery rate of the nonspliced peptides identified in task 3. (Time: Short)
+**4. Nonspliced Decoy Search**: Reversed peptide sequences are generated to later determine the false discovery rate of the nonspliced peptides identified in task 3. (Time: Short)
 
-**5. Aggregate results**: Aggregate the target and decoy search results from tasks 3 and 4 and assign q-values to each nonspliced peptide-spectral match. (Time: Instant)
+**5. Aggregate Results**: Aggregate the target and decoy search results from tasks 3 and 4 and assign q-values to each nonspliced peptide-spectral match. (Time: Instant)
 
 **6. N-terminus Search**: Only theoretical ions from the N-terminus are generated in the database. This search identifies the N-terminus of spliced peptides. (Time: Moderate)
 
@@ -24,6 +24,6 @@ Neo-Fusion requires several tasks to run and is largely built upon [MetaMorpheus
 
 **12. Database Update**: Changes the searched database from the exported trans-spliced peptides to the exported nonspliced peptides. (Time: Instant)
 
-**13. Nonspliced identification (Round 2)**: Nonspliced sequences were already identified in task 3, but those were possibly limited by the search space (searching trypsin, searching 8-16 mers). Neo-Fusion exported ambiguities that were identified in the database as a separate nonspliced database to account for missed peptides arising from semi-specific and nonspecific cleavages or peptides longer or shorter than expected. (Time: Very Short)
+**13. Nonspliced Identification (Round 2)**: Nonspliced sequences were already identified in task 3, but those were possibly limited by the search space (searching trypsin, searching 8-16 mers). Neo-Fusion exported ambiguities that were identified in the database as a separate nonspliced database to account for missed peptides arising from semi-specific and nonspecific cleavages or peptides longer or shorter than expected. (Time: Very Short)
 
-**14. FDR determination**: Cis-spliced, trans-spliced, and nonspliced results are aggregated and analyzed to determine a level of confidence for the discovered spliced peptides. (Time: Short)
+**14. FDR Determination**: Cis-spliced, trans-spliced, and nonspliced results are aggregated and analyzed to determine a level of confidence for the discovered spliced peptides. (Time: Short)
