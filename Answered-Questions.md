@@ -1,4 +1,4 @@
-Q: If a spliced peptide has multiple explanations as cis and/or trans, which possibly happens often, do you provide all these explanations in the result fasta file or do you just report the sequence?
+Q: If a spliced peptide has multiple explanations as cis and/or trans, do you provide all these explanations or do you just report the sequence?
  
 A: It is true that often a spectrum has multiple cis and trans explanations. Cis-spliced peptide sequences are provided explanations from their parent protein(s) in the form of 
 “ScanNumberIdentified_ProteinAccession_nStartResidue-nEndResidue_cStartResidue-cEndResidue | Proposed Cis Fusion Peptide”. Trans-spliced peptide sequences contain too many possible protein sources to realistically print, and as such are omitted in place of “ScanIdentified_Number”, where the Number is to provide a unique accession number when multiple spliced peptides match to the same spectrum. All cis-explanations are present in both the fasta and the results.
