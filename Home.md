@@ -1,4 +1,4 @@
-Welcome to the Neo-Fusion wiki!
+### Welcome to the Neo-Fusion wiki!
 
 [Search parameters explained](https://github.com/zrolfs/MetaMorpheus/wiki/Full-Neo-Fusion-Run-Parameters)
 
